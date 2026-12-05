@@ -5,13 +5,15 @@
   "scripts": {
     "dev": "next dev --port 3003",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "preview": "wrangler dev",
+    "deploy": "next build && wrangler deploy"
   },
   "dependencies": {
+    "@prismojs/react": "workspace:*",
     "@react-three/drei": "^10.0.0",
     "@react-three/fiber": "^9.0.0",
     "@react-three/postprocessing": "^3.0.0",
-    "@prismojs/react": "workspace:*",
     "gsap": "^3.12.5",
     "next": "^15.0.0",
     "postprocessing": "^6.39.0",
@@ -23,6 +25,7 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/three": "^0.169.0",
-    "typescript": "^5.4.5"
+    "typescript": "^5.4.5",
+    "wrangler": "^4.171.0"
   }
 }
