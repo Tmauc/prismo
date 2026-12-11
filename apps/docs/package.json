@@ -11,20 +11,20 @@
   },
   "dependencies": {
     "@prismojs/react": "workspace:*",
-    "@react-three/drei": "^10.0.0",
-    "@react-three/fiber": "^9.0.0",
-    "@react-three/postprocessing": "^3.0.0",
-    "gsap": "^3.12.5",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "gsap": "^3.15.1",
     "next": "^15.0.0",
-    "postprocessing": "^6.39.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "three": "^0.169.0"
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "@types/react": "^19.0.0",
-    "@types/three": "^0.169.0",
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.187.0",
     "typescript": "^5.4.5",
     "wrangler": "^4.171.0"
   }
