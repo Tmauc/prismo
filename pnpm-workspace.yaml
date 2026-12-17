@@ -1,3 +1,19 @@
 packages:
   - "packages/*"
   - "apps/*"
+
+minimumReleaseAge: 10080 # 7 days, in minutes
+minimumReleaseAgeStrict: true
+minimumReleaseAgeIgnoreMissingTime: false
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200 # 30 days: only recent versions are checked
+blockExoticSubdeps: true
+strictDepBuilds: true
+dangerouslyAllowAllBuilds: false
+# Every dependency with an install script. None is needed: the binaries come from
+# prebuilt platform packages (optionalDependencies), the scripts only check or relink them.
+allowBuilds:
+  esbuild: false # used by tsup and wrangler, binary from @esbuild/<platform>
+  fsevents: false # macOS file watcher of rollup and wrangler, binary shipped in the package
+  sharp: false # optional dependency of next and miniflare, binary from @img/sharp-<platform>
+  workerd: false # used by wrangler dev, binary from @cloudflare/workerd-<platform>
