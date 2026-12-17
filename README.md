@@ -98,11 +98,18 @@ prismo/
 
 ## Development
 
+Requires Node 26.13.1 (`.nvmrc`) and pnpm 12.22.0. Node 26 no longer ships corepack, so install pnpm with npm:
+
 ```bash
-pnpm install
+npm install -g pnpm@12.22.0
+pnpm install --frozen-lockfile
 pnpm dev        # Run everything in parallel
 pnpm build      # Build all packages + docs
 ```
+
+Installs are hardened in `pnpm-workspace.yaml`: versions younger than 7 days are refused, install scripts are blocked unless listed in `allowBuilds`, and `npm install` fails in this repository. For an urgent security fix, add `package@version` to `minimumReleaseAgeExclude` in the same pull request as the bump, with a comment giving the date to remove it.
+
+The `release` script sets `npm_config_force=true` because `changeset publish` runs `npm info` from the root, which the npm refusal would block.
 
 ## License
 
