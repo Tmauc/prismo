@@ -17,3 +17,6 @@ allowBuilds:
   fsevents: false # macOS file watcher of rollup and wrangler, binary shipped in the package
   sharp: false # optional dependency of next and miniflare, binary from @img/sharp-<platform>
   workerd: false # used by wrangler dev, binary from @cloudflare/workerd-<platform>
+
+overrides:
+  "next@15.5.29>postcss": 8.5.23
